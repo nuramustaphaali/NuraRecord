@@ -1,0 +1,6 @@
+Pillow
+pystray
+keyboard
+opencv-python
+numpy
+pyinstaller

@@ -1,0 +1,33 @@
+zaza.txt
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Logs and Databases
+*.log
+logs/
+src/logs/
+
+# User Data & Settings
+settings.json
+NuraRecord_Shots/
+NuraRecord_Safe/
+StressTest_Output/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Windows specifics
+Thumbs.db
+Desktop.ini
+
+# Video/Image temp files
+*.avi
+*.png
